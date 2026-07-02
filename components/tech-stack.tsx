@@ -34,7 +34,7 @@ export function TechStack() {
                   {items.map((item) => (
                     <li
                       key={item}
-                      className="rounded-md border border-border bg-background px-3 py-1.5 text-sm text-foreground"
+                      className="rounded-md border border-border bg-background px-3 py-1.5 text-sm text-foreground transition-all duration-300 hover:border-primary/50 hover:text-primary hover:shadow-[0_0_12px_oklch(0.87_0.19_128_/_15%)] cursor-default"
                     >
                       {item}
                     </li>
